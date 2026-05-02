@@ -1,0 +1,20 @@
+.loginpage{
+     height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+.sapUiMediumMargin{
+background-color: rgb(94, 224, 250);
+}
+.logbtn{
+    background-color: aqua;
+    color: brown;
+    align-items: center;
+    justify-content: center;
+}
+.btn{
+    background-color: aqua;
+}
+.sapMBtn[data-ui5-accesskey="r"],
+.sapMBtn[data-ui5-accesskey="c"] {
+  display: none;
+}

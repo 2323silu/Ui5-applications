@@ -1,0 +1,49 @@
+{
+      "Employee": [
+        {
+            "EmpId": "E001",
+            "Name": "ak",
+            "Department": "IT",
+            "Salary": 20000,
+            "Location": "BBSR",
+            "age": 24,
+            "remarks": "eligible"
+        },
+        {
+            "EmpId": "E002",
+            "Name": "sibasish",
+            "Department": "Management",
+            "Salary": 200000,
+            "Location": "ctc",
+            "age": 26,
+            "remarks": "eligible"
+        },
+        {
+            "EmpId": "E003",
+            "Name": "abhishek",
+            "Department": "hr",
+            "Salary": 30000,
+            "Location": "BBSR",
+            "age": 18,
+            "remarks":"eligible"
+        },
+        {
+            "EmpId": "E004",
+            "Name": "akd",
+            "Department": "IT",
+            "Salary": 50000,
+            "Location": "BBSR",
+            "age": 14,
+            "remarks": "eligible"
+        },
+        {
+            "EmpId": "E005",
+            "Name": "dasak",
+            "Department": "Development",
+            "Salary": 20000,
+            "Location": "puri",
+            "age": 20,
+            "remarks": "eligible"
+        }
+    ]
+}

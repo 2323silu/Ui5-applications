@@ -1,0 +1,86 @@
+<mvc:View controllerName="project3.controller.Detail"
+    displayBlock="true"
+    xmlns:mvc="sap.ui.core.mvc"
+     xmlns:l="sap.ui.layout"
+	xmlns:f="sap.ui.layout.form"
+    xmlns="sap.m">
+    <Page id="Detail">
+    <!-- <Title text="hii"></Title> -->
+	<!-- <Input value="{empmodel>EmpId}"></Input> -->
+    <VBox class="sapUiSmallMargin">
+		<f:SimpleForm
+			id="empform" 
+			editable="true"
+			layout="ResponsiveGridLayout"
+			title="Address"
+			labelSpanXL="3"
+			labelSpanL="3"
+			labelSpanM="3"
+			labelSpanS="12"
+			adjustLabelSpan="false"
+			emptySpanXL="4"
+			emptySpanL="4"
+			emptySpanM="4"
+			emptySpanS="0"
+			columnsXL="1"
+			columnsL="1"
+			columnsM="1"
+			singleContainerFullSize="false" >
+			<f:content >
+				<Label text="EmployeeID" />
+				<Input value="{empmodel1>EmpId}" />
+				<Label text="EmployeeNAME" />
+				<Input value="{empmodel1>Name}"></Input>
+				<Label text="EmployeeDEPT" />
+				<Input value="{empmodel1>Department}"></Input>
+				<Label text="EmployeeSALARY" />
+                <Input value="{empmodel1>Salary}"></Input>
+                <Label text="EmployeeLOCATION" />
+                <Input value="{empmodel1>Location}"></Input>
+				<!-- <Label text="Employee Age" />
+                <Input value="{empmodel>age}"></Input>
+				<Label text="EmployeeL Remark" />
+                <Input value="{empmodel>remarks}"></Input> -->
+				<Button press="clickon" text="save"></Button>
+				
+			</f:content>
+		</f:SimpleForm>
+	</VBox>
+
+	<!-- <VBox class="sapUiSmallMargin">
+		<f:SimpleForm id="SimpleFormChange354"
+			editable="true"
+			layout="ResponsiveGridLayout"
+			title="Address"
+			labelSpanXL="3"
+			labelSpanL="3"
+			labelSpanM="3"
+			labelSpanS="12"
+			adjustLabelSpan="false"
+			emptySpanXL="4"
+			emptySpanL="4"
+			emptySpanM="4"
+			emptySpanS="0"
+			columnsXL="1"
+			columnsL="1"
+			columnsM="1"
+			singleContainerFullSize="false"
+             >
+			<f:content >
+				<Label text="Student ID" />
+				<Input id="name" value="{empmodel>/newStudent/StudentID}" />
+				<Label text="StudentNAME" />
+				<Input value="{empmodel>/newStudent/StudentNAME}"></Input>
+				<Label text="Student Age" />
+				<Input value="{empmodel>/newStudent/StudentAge}"></Input>
+				<Label text="Student Course" />
+                <Input value="{empmodel>/newStudent/StudentCourse}"></Input>
+                <Label text="Student City" />
+                <Input value="{empmodel>/newStudent/StudentCity}"></Input>
+                <Button press="clickon" text="save"></Button>
+				
+			</f:content>
+		</f:SimpleForm>
+	</VBox> -->
+    </Page>
+</mvc:View>

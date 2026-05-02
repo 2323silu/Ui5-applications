@@ -1,0 +1,146 @@
+<mvc:View xmlns:core="sap.ui.core" controllerName="praticeuiproject.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:f="sap.f"
+    xmlns="sap.m"
+    xmlns:fb="sap.ui.comp.filterbar"
+	xmlns:svm="sap.ui.comp.smartvariants">
+    	<Panel>
+
+		<headerToolbar >
+			<OverflowToolbar style="Clear" class="customToolbar">
+                <Image src="images/sapimg.webp" width="50px" height="50px"></Image>
+				<Title
+					text="Manage Products"
+					level="H1"
+                     class="myTitleColor"
+				/>
+
+				<ToolbarSpacer />
+				<Button  press="onPress" icon="sap-icon://search"/>
+                <Button  press="onPress" icon="sap-icon://bell"/>
+                <Button  press="onPress" icon="sap-icon://overflow"/>
+                <Image src="images/gettyimages-97767810-612x612.jpg" width="30px" height="30px"></Image>
+                <Button  press="onPress" icon="sap-icon://add-product"/>
+			</OverflowToolbar>
+		</headerToolbar>
+
+		<f:DynamicPage id="dynamicPage">
+			<f:title>
+				<f:DynamicPageTitle>
+					<f:heading>
+
+						<VariantManagement id="vm"
+							select="onSelect"
+							save="onSave"
+							manage="onManage"
+							selectedKey="2"
+							defaultKey="2"
+							showFooter="true"
+							popoverTitle="my Favorites">
+							<items>
+								<VariantItem key="2" title="Standard"
+									author="A"
+									favorite="true"
+									visible="true"
+									executeOnSelect="false"
+									rename="true"
+									changeable="true"
+									remove="true"
+									sharing="Private" />
+							</items>
+						</VariantManagement>
+
+					</f:heading>
+
+
+				</f:DynamicPageTitle>
+			</f:title>
+             <f:header>
+        <f:DynamicPageHeader>
+            <f:content>
+
+                <fb:FilterBar id="filterbar"
+                    persistencyKey="myPersKey"
+                    useToolbar="false"
+                    search=".onSearch"
+                    filterChange=".onFilterChange"
+                    afterVariantLoad=".onAfterVariantLoad">
+
+                    <fb:filterGroupItems>
+                        <fb:FilterGroupItem name="Search" label="Search" groupName="Group1" visibleInFilterBar="true">
+                            <fb:control>
+                                    <SearchField 
+                                        id="invoiceList"
+                                        width="100%" 
+                                        placeholder="Search Products"
+                                        search=".onSearchLive" />
+                            </fb:control>
+                     </fb:FilterGroupItem>
+
+                        <fb:FilterGroupItem name="Main Category" label="Main Category" groupName="Group1" visibleInFilterBar="true">
+                            <fb:control>
+                                <MultiComboBox
+                                    showSecondaryValues="true"
+                                    selectionChange=".onSelectionChange"
+                                    items="{Lapmodel>/Laptops}">
+                                    <core:Item key="{Lapmodel>id}" text="{Lapmodel>name}"/>
+                                </MultiComboBox>
+                            </fb:control>
+                        </fb:FilterGroupItem>
+
+                        <fb:FilterGroupItem name="Average Rating" label="Average Rating" groupName="Group1" visibleInFilterBar="true">
+                            <fb:control>
+                                <MultiComboBox
+                                    selectionChange=".onSelectionChange"
+                                    items="{Lapmodel>/Laptops}">
+                                    <core:Item key="" text="{Lapmodel>averageRating}"/>
+                                </MultiComboBox>
+                            </fb:control>
+                        </fb:FilterGroupItem>
+
+                        <fb:FilterGroupItem name="Price" label="Price" groupName="Group1" visibleInFilterBar="true">
+                            <fb:control>
+                                <MultiComboBox
+                                    selectionChange=".onSelectionChange"
+                                    items="{Lapmodel>/Laptops}">
+                                    <core:Item key="" text="{Lapmodel>price}"/>
+                                </MultiComboBox>
+                            </fb:control>
+                        </fb:FilterGroupItem>
+
+                    </fb:filterGroupItems>
+
+                </fb:FilterBar>
+
+            </f:content>
+        </f:DynamicPageHeader>
+    </f:header>
+    <f:content>
+    </f:content>
+
+		</f:DynamicPage>
+        <Table items="{Lapmodel>/Laptops}" id="ProductList" itemPress="onsave" mode="MultiSelect" type="Navigation">
+        <columns>
+            <Column ><Text text=""></Text></Column>
+            <Column ><Text text="NAME"></Text></Column>
+            <Column ><Text text="Description"></Text></Column>
+            <Column ><Text text="AverageRating"></Text></Column>
+            <Column ><Text text="Price"></Text></Column>
+            <Column ><Text text=""></Text></Column>
+             <Column ><Text text=""></Text></Column>
+        </columns>
+        <items>
+            <ColumnListItem navigated="true" type="Active">
+                <Image src="{Lapmodel>image}" height="50px" width="50px"></Image>
+                <Text text="{Lapmodel>name}"/>
+                <Text text="{Lapmodel>description}"/> 
+                <RatingIndicator id="RI_default" maxValue="5" class="sapUiSmallMarginBottom" value="{Lapmodel>averageRating}" tooltip="Rating Tooltip" />
+                <Text text="{Lapmodel>price}"/>
+                <Button text="Edit"></Button>
+                <Button icon="sap-icon://feeder-arrow"></Button>
+            </ColumnListItem>
+        </items>
+    </Table>
+
+	</Panel>
+</mvc:View>

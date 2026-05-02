@@ -1,0 +1,28 @@
+<mvc:View controllerName="project5.controller.Attendance"
+    displayBlock="true"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page title="Attendance">
+        <Text text="Welcome to Attendance"/>
+        <Table items="{empmodel>/Employee}" itemPress="" class="atttable" >
+        <columns>
+            <Column ><Text text="Employee Name"></Text></Column>
+            <Column ><Text text="Department"></Text></Column>
+            <Column ><Text text="Present Days"></Text></Column>
+            <Column ><Text text="Absent Days"></Text></Column>
+            <Column ><Text text="Salary"></Text></Column>
+        </columns>
+        <items>
+            <ColumnListItem>
+                <Text text="{empmodel>Name}"/>
+                <Text text="{empmodel>Department}"/>
+                <Text text="{empmodel>PresentDays}"/>
+                <Text text="{empmodel>AbsentDays}"/>
+                <Text text="{empmodel>Salary}"/>
+            </ColumnListItem>
+        </items>
+    </Table>
+    </Page>
+
+</mvc:View>

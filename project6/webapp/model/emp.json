@@ -1,0 +1,84 @@
+{
+  "Employee": [
+    {
+      "empId": "E001",
+      "firstName": "Ashish",
+      "lastName": "Kumar",
+      "age": 25,
+      "gender": "Male",
+      "department": "IT",
+      "designation": "SAP UI5 Developer",
+      "salary": 50000,
+      "currency": "INR",
+      "email": "ashish.kumar@example.com",
+      "phone": "9876543210",
+      "status": "Active",
+      "joiningDate": "2023-06-15",
+      "address": {
+        "city": "Bhubaneswar",
+        "state": "Odisha",
+        "country": "India"
+      }
+    },
+    {
+      "empId": "E002",
+      "firstName": "Priya",
+      "lastName": "Sharma",
+      "age": 28,
+      "gender": "Female",
+      "department": "HR",
+      "designation": "HR Manager",
+      "salary": 60000,
+      "currency": "INR",
+      "email": "priya.sharma@example.com",
+      "phone": "9123456780",
+      "status": "Active",
+      "joiningDate": "2022-03-10",
+      "address": {
+        "city": "Delhi",
+        "state": "Delhi",
+        "country": "India"
+      }
+    },
+    {
+      "empId": "E003",
+      "firstName": "Rahul",
+      "lastName": "Das",
+      "age": 30,
+      "gender": "Male",
+      "department": "Finance",
+      "designation": "Accountant",
+      "salary": 45000,
+      "currency": "INR",
+      "email": "rahul.das@example.com",
+      "phone": "9988776655",
+      "status": "Inactive",
+      "joiningDate": "2021-11-20",
+      "address": {
+        "city": "Cuttack",
+        "state": "Odisha",
+        "country": "India"
+      }
+    },
+    {
+      "empId": "E004",
+      "firstName": "Sneha",
+      "lastName": "Patel",
+      "age": 26,
+      "gender": "Female",
+      "department": "Sales",
+      "designation": "Sales Executive",
+      "salary": 40000,
+      "currency": "INR",
+      "email": "sneha.patel@example.com",
+      "phone": "9012345678",
+      "status": "Active",
+      "joiningDate": "2024-01-05",
+      "address": {
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India"
+      }
+    }
+  ]
+}

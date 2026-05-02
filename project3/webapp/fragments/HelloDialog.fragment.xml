@@ -1,0 +1,69 @@
+<core:FragmentDefinition
+   xmlns="sap.m"
+   xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout"
+	xmlns:f="sap.ui.layout.form">
+   <!-- <Dialog
+      id="helloDialog"
+      title="Hello Badge Bytes ">
+     <Table items="{empmodel>/Employee}" itemPress="clickon"  >
+    <columns>
+    <Column ><Text text="EmployeeID"></Text></Column>
+    <Column ><Text text="EmployeeNAME"></Text></Column>
+    <Column ><Text text="EmployeeDEPT"></Text></Column>
+    <Column ><Text text="EmployeeSALARY"></Text></Column>
+    <Column ><Text text="EmployeeLOCATION"></Text></Column>
+    </columns>
+    <items>
+    <ColumnListItem navigated="true" type="Active" >
+    <cells><Text text="{empmodel>EmpId}"></Text></cells>
+     <cells><Text text="{empmodel>Name}"></Text></cells>
+      <cells><Text text="{empmodel>Department}"></Text></cells>
+       <cells><Text text="{empmodel>Salary}"></Text></cells>
+        <cells><Text text="{empmodel>Location}"></Text></cells>
+    </ColumnListItem>
+    </items>
+    </Table>
+
+    <VBox class="sapUiSmallMargin">
+		<f:SimpleForm 
+			editable="true"
+			layout="ResponsiveGridLayout"
+			title="Address"
+			labelSpanXL="3"
+			labelSpanL="3"
+			labelSpanM="3"
+			labelSpanS="12"
+			adjustLabelSpan="false"
+			emptySpanXL="4"
+			emptySpanL="4"
+			emptySpanM="4"
+			emptySpanS="0"
+			columnsXL="1"
+			columnsL="1"
+			columnsM="1"
+			singleContainerFullSize="false"
+            binding="{simpmodel>/}" >
+			<f:content >
+				<Label text="EmployeeID" />
+				<Input value="{simpmodel>EmpId}" />
+				<Label text="EmployeeNAME" />
+				<Input value="{simpmodel>Name}"></Input>
+				<Label text="EmployeeDEPT" />
+				<Input value="{simpmodel>Department}"></Input>
+				<Label text="EmployeeSALARY" />
+                <Input value="{simpmodel>Salary}"></Input>
+                <Label text="EmployeeLOCATION" />
+                <Input value="{simpmodel>Location}"></Input>
+				
+			</f:content>
+		</f:SimpleForm>
+	</VBox>
+    <beginButton>
+         <Button
+            text="dismiss"
+            press=".onCloseDialog"/>
+      </beginButton>
+
+      </Dialog> -->
+</core:FragmentDefinition>

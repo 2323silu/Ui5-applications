@@ -1,0 +1,32 @@
+{
+    "Employee":[
+        {
+    "Name": "Rahul",
+    "Department": "IT",
+    "PresentDays": 22,
+    "AbsentDays": 2,
+    "Salary": 50000
+  },
+  {
+    "Name": "Priya",
+    "Department": "HR",
+    "PresentDays": 20,
+    "AbsentDays": 4,
+    "Salary": 55000
+  },
+  {
+    "Name": "Amit",
+    "Department": "QA",
+    "PresentDays": 21,
+    "AbsentDays": 3,
+    "Salary": 45000
+  },
+  {
+    "Name": "Sneha",
+    "Department": "Management",
+    "PresentDays": 23,
+    "AbsentDays": 1,
+    "Salary": 70000
+  }
+    ]
+}

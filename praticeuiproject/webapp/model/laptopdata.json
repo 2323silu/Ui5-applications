@@ -1,0 +1,84 @@
+{
+"Laptops":[
+  {
+    "id": 1,
+    "image": "images/design-medium.jpg",
+    "name": "Dell Inspiron 15",
+    "description": "15.6\" FHD, Intel i5 12th Gen, 8GB RAM, 512GB SSD",
+    "averageRating": 4,
+    "price": 650.99
+  },
+  {
+    "id": 2,
+    "image": "images/img2.webp",
+    "name": "HP Pavilion 14",
+    "description": "14\" FHD, Ryzen 5, 8GB RAM, 512GB SSD",
+    "averageRating": 3,
+    "price": 599.49
+  },
+  {
+    "id": 3,
+    "image": "images/img3.avif",
+    "name": "Lenovo IdeaPad Slim 5",
+    "description": "15.6\" FHD, Intel i7, 16GB RAM, 512GB SSD",
+    "averageRating": 5,
+    "price": 899.99
+  },
+  {
+    "id": 4,
+    "image": "images/img4.webp",
+    "name": "Asus VivoBook 15",
+    "description": "15.6\" FHD, Ryzen 7, 16GB RAM, 512GB SSD",
+    "averageRating": 4,
+    "price": 749.00
+  },
+  {
+    "id": 5,
+    "image": "images/img5.webp",
+    "name": "Acer Aspire 7",
+    "description": "15.6\" FHD, Intel i5, 8GB RAM, GTX 1650",
+    "averageRating": 4,
+    "price": 820.75
+  },
+  {
+    "id": 6,
+    "image": "images/img6.webp",
+    "name": "Apple MacBook Air M1",
+    "description": "13\" Retina, Apple M1 chip, 8GB RAM, 256GB SSD",
+    "averageRating": 5,
+    "price": 999.99
+  },
+  {
+    "id": 7,
+    "image": "https://m.media-amazon.com/images/I/41mooSUT0ML._SY300_SX300_QL70_FMwebp_.jpg",
+    "name": "MSI Modern 14",
+    "description": "14\" FHD, Intel i5, 8GB RAM, 512GB SSD",
+    "averageRating": 3,
+    "price": 679.20
+  },
+  {
+    "id": 8,
+    "image": "https://rukminim2.flixcart.com/image/1536/1536/xif0q/computer/d/j/s/-original-imahg5ftsdtzznhg.jpeg?q=90",
+    "name": "Samsung Galaxy Book 2",
+    "description": "15.6\" AMOLED, Intel i5, 16GB RAM, 512GB SSD",
+    "averageRating": 4,
+    "price": 920.50
+  },
+  {
+    "id": 9,
+    "image": "https://m.media-amazon.com/images/I/71KML--Vz9L._SL1500_.jpg",
+    "name": "HP Victus Gaming Laptop",
+    "description": "16\" FHD, Ryzen 5, 16GB RAM, RTX 3050",
+    "averageRating": 5,
+    "price": 1050.00
+  },
+  {
+    "id": 10,
+    "image": "https://m.media-amazon.com/images/I/71WdTVpXZkL._SL1500_.jpg",
+    "name": "Dell XPS 13",
+    "description": "13.4\" UHD+, Intel i7, 16GB RAM, 1TB SSD",
+    "averageRating": 5,
+    "price": 1299.99
+  }
+]
+}

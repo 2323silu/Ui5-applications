@@ -1,0 +1,113 @@
+<mvc:View
+    controllerName="praticeuiproject.controller.Edit"
+    displayBlock="true"
+
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:uxap="sap.uxap"
+    xmlns:form="sap.ui.layout.form"
+    xmlns:layout="sap.ui.layout"
+    xmlns:unified="sap.ui.unified">
+
+    <App>
+
+        <uxap:ObjectPageLayout showFooter="true">
+
+        
+            <uxap:headerTitle>
+                <uxap:ObjectPageDynamicHeaderTitle>
+
+                    <uxap:expandedHeading>
+                        <Title text="{Lapmodel>name}" />
+                    </uxap:expandedHeading>
+
+                    <uxap:actions>
+                        <Button text="Delete"/>
+                    </uxap:actions>
+
+                </uxap:ObjectPageDynamicHeaderTitle>
+            </uxap:headerTitle>
+
+
+            
+            <uxap:sections>
+
+               
+                <uxap:ObjectPageSection title="Header">
+                    <uxap:subSections>
+                        <uxap:ObjectPageSubSection>
+
+                            <uxap:blocks>
+
+                                <form:SimpleForm editable="true">
+
+                                    <Label text="Image"/>
+                                    <HBox>
+                                        <Image src="{Lapmodel>image}" width="80px"/>
+                                        <unified:FileUploader buttonText="Upload Image"/>
+                                    </HBox>
+
+                                    <Label text="Name"/>
+                                    <Input value="{Lapmodel>name}"/>
+
+                                    <Label text="Price"/>
+                                    <Input value="{Lapmodel>price}"/>
+
+                                    <Label text="Category"/>
+                                    <Input value="Computer Systems"/>
+
+                                    <Label text="Description"/>
+                                    <TextArea value="{Lapmodel>description}"/>
+
+                                </form:SimpleForm>
+
+                            </uxap:blocks>
+
+                        </uxap:ObjectPageSubSection>
+                    </uxap:subSections>
+                </uxap:ObjectPageSection>
+
+
+               
+                <uxap:ObjectPageSection title="Product Information">
+                    <uxap:subSections>
+                        <uxap:ObjectPageSubSection>
+
+                            <uxap:blocks>
+
+                                <form:SimpleForm editable="true">
+
+                                    <Label text="Height"/>
+                                    <Input value="3"/>
+
+                                    <Label text="Width"/>
+                                    <Input value="30"/>
+
+                                    <Label text="Depth"/>
+                                    <Input value="18"/>
+
+                                </form:SimpleForm>
+
+                            </uxap:blocks>
+
+                        </uxap:ObjectPageSubSection>
+                    </uxap:subSections>
+                </uxap:ObjectPageSection>
+
+            </uxap:sections>
+
+
+            
+            <uxap:footer>
+                <OverflowToolbar >
+                    <ToolbarSpacer/>
+                    <Button text="Save" type="Emphasized" press="onSave"/>
+                    <Button text="Cancel" press="onCancel"/>
+                </OverflowToolbar>
+            </uxap:footer>
+
+        </uxap:ObjectPageLayout>
+
+    </App>
+
+</mvc:View>

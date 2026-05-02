@@ -1,0 +1,36 @@
+<mvc:View xmlns:cards="sap.f.cards" controllerName="project5.controller.Dashboard"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:f="sap.f"
+    xmlns:card="sap.f.cards"
+    xmlns="sap.m"
+    xmlns:unified="sap.ui.unified">
+
+    <Page title="Dashboard">
+    <VBox class="sapUiMediumMargin">
+            <f:Card width="320px">
+                <f:header>
+                    <card:Header
+                        title="{/name}"
+                        subtitle="{/designation}"
+                        iconSrc="{/image}" />
+                </f:header>
+                <f:content>
+                    <VBox class="sapUiSmallMargin">
+                        <Text text="Email: {/email}" />
+                        <Text text="Phone: {/phone}" />
+                        <Text text="Location: {/location}" />
+                    </VBox>
+                </f:content>
+
+            </f:Card>
+            <unified:Calendar
+                id="calendar"
+                width="100%"
+                select="onDateSelect" />
+
+        </VBox>
+
+
+    </Page>
+
+</mvc:View>

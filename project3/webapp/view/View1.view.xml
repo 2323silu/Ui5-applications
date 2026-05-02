@@ -1,0 +1,246 @@
+<mvc:View controllerName="project3.controller.View1"
+    xmlns="sap.ui.table"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout"
+	xmlns:f="sap.ui.layout.form"
+    xmlns:m="sap.m">
+    <m:Page id="page" title="{i18n>title}">
+    <!-- <content>
+    <VBox >
+    <Input
+    width="10rem"
+    type="Text"
+    placeholder="enter mane" />
+     <Input
+    width="10rem"
+    type="Password"
+    placeholder="enter password" />
+    <Button text="click me" type="Default" press="onclick"/>
+   </VBox>
+    </content> 
+    <content>
+            <HBox alignItems="Center" spacing="1rem">
+                <Label text="Employee Name" />
+                <Text text="Ashish Kumar" />
+            </HBox>
+        </content>
+        <VBox class="sapUiSmallMargin">
+		<Label text="Default RadioButton use" labelFor="GroupA" />
+		<RadioButtonGroup id="GroupA">
+			<RadioButton text="Easy" />
+			<RadioButton text="Medium" />
+			<RadioButton text="Difficult" />
+		</RadioButtonGroup>
+	</VBox>
+    <content>
+    <Bar >
+    <contentLeft> 
+    	 <Image
+    src="webapp/images/image.png"
+     />
+    </contentLeft>
+    <contentMiddle>
+     <Title text="My Application" />
+    </contentMiddle>
+    <contentRight><Button
+                        text="Submit"
+                        press="onSubmit" />
+    </contentRight>
+    </Bar>
+    </content>
+<Image
+    src="webapp/images/image.png"
+     /> 
+
+     <Input id="enter" placeholder="enter anything except negative sign" width="50rem" liveChange="onClick" ></Input> -->
+
+     <!-- <Button
+         id="helloDialogButton"
+         text="hello std"
+         press=".onOpenDialog"
+         class="sapUiSmallMarginEnd"/>
+      -->
+     <!-- <Toolbar >
+    <Title text="EmployeeTable"></Title>
+    <Button icon="sap-icon://table-view"></Button>
+   <ComboBox items="{empmodel>/Employee}">
+   <core:Item key="{empmodel>Name}" text="{empmodel>Name}" />
+   </ComboBox>
+   </Toolbar> -->
+   
+
+   
+    <!-- <Table  items="{
+            path : 'empmodel>/Employee',
+            sorter : {
+                path : 'Name',
+                group : false
+                
+            }
+
+        }" itemPress="onPress" id="invoiceList" type="Navigation" >
+     <headerToolbar>
+         <Toolbar>
+            <Title text="Employee Details"/>
+            <ToolbarSpacer/>
+            <SearchField 
+               width="50%" 
+               search=".onempsearch"/>
+         </Toolbar>
+      </headerToolbar>
+    <columns >
+    <Column ><Text text="Employee Id"></Text></Column>
+    <Column ><Text text="Employee Name"></Text></Column>
+    <Column ><Text text="Employee Dept"></Text></Column>
+    <Column ><Text text="Employee Salary"></Text></Column>
+    <Column ><Text text="Employee Location"></Text></Column>
+    <Column ><Text text="Employee Age"></Text></Column>
+    <Column ><Text text="Remarks"></Text></Column>
+
+    </columns>
+    <items>
+    <ColumnListItem navigated="true" type="Active" >
+       <cells>
+       <Text text="{empmodel>EmpId}"></Text>
+       <Text text="{empmodel>Name}"></Text>
+       <Text text="{empmodel>Department}"/> -->
+       <!-- <Text text="{=${empmodel>Salary}>20000 ? 'Success' : 'Error'}"></Text> -->
+       <!-- <ObjectStatus text="{empmodel>Salary}" state="{=${empmodel>Salary}>20000 ? 'Success' : 'Error'}"></ObjectStatus>
+        <Text text="{empmodel>Location}"></Text>
+        <ObjectStatus text="{empmodel>age}" icon="sap-icon://sys-enter-2" state="{
+                            path: 'empmodel>age',
+                            formatter: '.formatter.checkage'
+                        }"></ObjectStatus>
+        <Text text="{path: 'empmodel>age',
+                    formatter: '.formatter.checkvalid'}" ></Text>
+       </cells>
+    </ColumnListItem>
+    </items>
+    </Table>  -->
+    <!-- <m:content>
+			<Table
+				rows="{empmodel1>/Employee}"
+				selectionMode="MultiToggle"
+				ariaLabelledBy="title"
+                cellClick="onPress"
+            > -->
+            <!-- <rowActionTemplate>
+            <RowAction >
+            <RowActionItem type="Navigation" press=".onPress"></RowActionItem>
+            </RowAction>
+            </rowActionTemplate> -->
+				<!-- <columns>
+					<Column width="11rem">
+						<m:Label text="EmpId" />
+						<template>
+							<m:Text text="{empmodel1>EmpId}" wrapping="false" />
+						</template>
+					</Column>
+                    <Column width="11rem">
+						<m:Label text="Name" />
+						<template>
+							<m:Text text="{empmodel1>Name}" wrapping="false" />
+						</template>
+					</Column>
+                    <Column width="11rem">
+						<m:Label text="Department" />
+						<template>
+							<m:Text text="{empmodel1>Department}" wrapping="false" />
+						</template>
+					</Column>
+                    <Column width="11rem">
+						<m:Label text="Salary" />
+						<template>
+							<m:Text text="{empmodel1>Salary}" wrapping="false" />
+						</template>
+					</Column>
+                    <Column width="11rem">
+						<m:Label text="Location" />
+						<template>
+							<m:Text text="{empmodel1>Location}" wrapping="false" />
+						</template>
+					</Column>
+					
+				</columns>
+			</Table>
+		</m:content> -->
+
+    <!-- <VBox class="sapUiSmallMargin">
+		<f:SimpleForm 
+			editable="true"
+			layout="ResponsiveGridLayout"
+			title="Address"
+			labelSpanXL="3"
+			labelSpanL="3"
+			labelSpanM="3"
+			labelSpanS="12"
+			adjustLabelSpan="false"
+			emptySpanXL="4"
+			emptySpanL="4"
+			emptySpanM="4"
+			emptySpanS="0"
+			columnsXL="1"
+			columnsL="1"
+			columnsM="1"
+			singleContainerFullSize="false"
+            binding="{simpmodel>/}" >
+			<f:content >
+				<Label text="EmployeeID" />
+				<Input value="{simpmodel>EmpId}" />
+				<Label text="EmployeeNAME" />
+				<Input value="{simpmodel>Name}"></Input>
+				<Label text="EmployeeDEPT" />
+				<Input value="{simpmodel>Department}"></Input>
+				<Label text="EmployeeSALARY" />
+                <Input value="{simpmodel>Salary}"></Input>
+                <Label text="EmployeeLOCATION" />
+                <Input value="{simpmodel>Location}"></Input>
+				
+			</f:content>
+		</f:SimpleForm>
+	</VBox> -->
+    <!-- <Button
+         id="helloDialogButton"
+         text="click"
+         press="onOpenDialog"
+         class="sapUiSmallMarginEnd"/> -->
+
+        <!-- <List itemPress="onPress"
+	id="EmpIdTable2"
+	items="{empmodel>/Employee}">
+        <items>
+          <CustomListItem  type="Active"> 
+               
+               <Text text="{empmodel>EmpId} x "></Text>
+               <Text text="{empmodel>Name} x "></Text>
+               <Text text="{empmodel>Department} x "></Text>
+               <Text text="{empmodel>Salary} x "></Text>
+               <Text text="{empmodel>Location}"/>
+    
+               
+          </CustomListItem> 
+        </items>
+    </List> -->
+
+    <!-- <Button press="onPress" text="click here"></Button>
+    <Table items="{empmodel>/students}" itemPress=""  >
+        <columns>
+            <Column ><Text text="EmployeeID"></Text></Column>
+            <Column ><Text text="EmployeeNAME"></Text></Column>
+            <Column ><Text text="EmployeeDEPT"></Text></Column>
+            <Column ><Text text="EmployeeSALARY"></Text></Column>
+            <Column ><Text text="EmployeeLOCATION"></Text></Column>
+        </columns>
+        <items>
+            <ColumnListItem>
+                <Text text="{empmodel>StudentID}"/>
+                <Text text="{empmodel>StudentNAME}"/>
+                <Text text="{empmodel>StudentAge}"/>
+                <Text text="{empmodel>StudentCourse}"/>
+                <Text text="{empmodel>StudentCity}"/>
+            </ColumnListItem>
+        </items>
+    </Table> -->
+    </m:Page>
+</mvc:View>

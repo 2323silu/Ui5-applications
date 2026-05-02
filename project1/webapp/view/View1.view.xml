@@ -1,0 +1,40 @@
+<mvc:View controllerName="nm.project1.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <Input
+    id="nameInput"
+   width="10rem"
+
+   placeholder="Enter name"/>
+   <Input
+   id="titleInput"
+   width="10rem"
+
+   placeholder="Enter title"/>
+<Button text="Ok" press="onPress" />
+<Text id="resultText" />
+<VBox >
+<DatePicker
+id="dates"
+placeholder="enter date of birth" 
+></DatePicker>
+<Link  text="www.google.com"
+       href="http://www.sap.com" >
+</Link>
+<Switch customTextOn="yes" customTextOff="no"></Switch>
+<SearchField ></SearchField>
+<TextArea ></TextArea>
+<CheckBox text="A"></CheckBox>
+<CheckBox text="B"></CheckBox>
+<CheckBox text="C"></CheckBox>
+<Image src="../Images/OIP.jpg"></Image>
+</VBox> -->
+<Input id="name" placeholder="enter name" width="10rem"/>
+<Input id="lname" placeholder="enter last name" width="10rem"/> 
+<Button text="submit" press="onPress"/>
+<Text id="result"/>
+
+    </Page>
+    
+</mvc:View>

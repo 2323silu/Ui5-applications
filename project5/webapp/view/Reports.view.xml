@@ -1,0 +1,86 @@
+<mvc:View controllerName="project5.controller.Reports"
+    displayBlock="true"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:viz="sap.viz.ui5.controls" 
+    xmlns:layout="sap.ui.layout"
+    xmlns:viz.feeds="sap.viz.ui5.controls.common.feeds"
+    xmlns:viz.data="sap.viz.ui5.data" height="100%">
+
+    <Page title="Reports">
+        <Text text="Employee vs Present Days"/>
+        <layout:FixFlex id='chartFixFlex' minFlexSize="250">
+         <layout:flexContent>
+            <viz:VizFrame id="idVizFrame" uiConfig="{applicationSet:'fiori'}"
+                height='100%' width="100%" vizType='bar'>
+                <viz:dataset>
+                    <viz.data:FlattenedDataset data="{empmodel>/Employee}">
+                        <viz.data:dimensions>
+                            <viz.data:DimensionDefinition name="Employee Name"
+                                value="{empmodel>Name}" />
+                        </viz.data:dimensions>
+                        <viz.data:measures>
+                            <viz.data:MeasureDefinition name="Present Days"
+                                value="{empmodel>PresentDays}" />
+                        </viz.data:measures>
+                    </viz.data:FlattenedDataset>
+                </viz:dataset>
+
+               <viz:feeds>
+                        <viz.feeds:FeedItem
+                            uid="valueAxis"
+                            type="Measure"
+                            values="Present Days" />
+                        <viz.feeds:FeedItem
+                            uid="categoryAxis"
+                            type="Dimension"
+                            values="Employee Name" />
+                    </viz:feeds>
+                <viz:dependents>
+                    <viz:Popover id="idPopOver"></viz:Popover>
+                </viz:dependents>
+            </viz:VizFrame>
+        </layout:flexContent>
+    </layout:FixFlex>
+    <layout:FixFlex >
+        <layout:flexContent>
+
+        <viz:VizFrame id="idVizFrame1" uiConfig="{applicationSet:'fiori'}"
+                height='100%' width="100%" vizType='pie'  vizProperties="{
+                        title: { text: 'Employee Present Days' },
+                        plotArea: {
+                            dataLabel: {
+                                visible: true,
+                                type: 'value'
+                            }
+                        }
+                    }">
+                <viz:dataset>
+                    <viz.data:FlattenedDataset data="{empmodel>/Employee}">
+                        <viz.data:dimensions>
+                            <viz.data:DimensionDefinition name="Employee Name"
+                                value="{empmodel>Name}" />
+                        </viz.data:dimensions>
+                        <viz.data:measures>
+                            <viz.data:MeasureDefinition name="Present Days"
+                                value="{empmodel>PresentDays}" />
+                        </viz.data:measures>
+                    </viz.data:FlattenedDataset>
+                </viz:dataset>
+
+                <viz:feeds>
+                    <viz.feeds:FeedItem uid="size" type="Measure"
+                        values="Present Days" />
+                    <viz.feeds:FeedItem uid="color" type="Dimension"
+                        values="Employee Name" />
+                </viz:feeds>
+                <viz:dependents>
+                    <viz:Popover id="idPopOver1"></viz:Popover>
+                </viz:dependents>
+            </viz:VizFrame>
+            </layout:flexContent>
+
+    </layout:FixFlex>
+    </Page>
+
+</mvc:View>

@@ -1,0 +1,107 @@
+<mvc:View controllerName="praticeuiproject.controller.Detail"
+    displayBlock="true"
+    xmlns:mvc="sap.ui.core.mvc"
+	xmlns="sap.uxap"
+	xmlns:layout="sap.ui.layout"
+	xmlns:m="sap.m"
+	xmlns:goals="sap.uxap.sample.SharedBlocks.goals">
+    <m:App id="app1">
+    <ObjectPageLayout id="ObjectPageLayout">
+
+    <!--  HEADER TITLE -->
+    <headerTitle>
+        <ObjectPageDynamicHeaderTitle>
+
+            <!-- Expanded -->
+            <expandedHeading>
+                <m:Title text="{Lapmodel>name}" wrapping="true"/>
+            </expandedHeading>
+
+            <!-- Snapped -->
+            <snappedHeading>
+                <m:FlexBox alignItems="Center">
+                    <m:Avatar src="{Lapmodel>image}" displaySize="S"
+                        class="sapUiTinyMarginEnd"/>
+                    <m:Title text="{Lapmodel>name}" wrapping="true"/>
+                </m:FlexBox>
+            </snappedHeading>
+
+            <!-- Description -->
+            <expandedContent>
+                <m:Text text="{Lapmodel>description}"/>
+            </expandedContent>
+
+            <snappedContent>
+                <m:Text text="{Lapmodel>description}"/>
+            </snappedContent>
+
+            <!-- Actions -->
+            <actions>
+                <m:Button text="Edit" type="Emphasized" press="onedit"/>
+                <m:Button text="Delete" press="ondelete"/>
+            </actions>
+
+        </ObjectPageDynamicHeaderTitle>
+    </headerTitle>
+
+
+    <!-- 🔹 HEADER CONTENT -->
+    <headerContent>
+        <m:FlexBox wrap="Wrap">
+
+            <!-- Laptop Image -->
+            <m:Avatar src="{Lapmodel>image}" displaySize="L"
+                class="sapUiTinyMarginEnd"/>
+
+            <!-- Laptop Details -->
+            <layout:VerticalLayout class="sapUiSmallMarginBeginEnd">
+                <m:ObjectStatus title="Name" text="{Lapmodel>name}"/>
+                <m:ObjectStatus title="Price" text="{Lapmodel>price} USD"/>
+                <m:ObjectStatus title="Availability" text="In Stock" state="Success"/>
+            </layout:VerticalLayout>
+
+            <layout:VerticalLayout class="sapUiSmallMarginBeginEnd">
+                <m:ObjectStatus title="Description" text="{Lapmodel>description}"/>
+            </layout:VerticalLayout>
+
+            <!-- Rating -->
+            <layout:VerticalLayout class="sapUiSmallMarginBeginEnd">
+                <m:ObjectStatus text="Average Rating"/>
+                <m:RatingIndicator value="{Lapmodel>averageRating}" maxValue="5"/>
+            </layout:VerticalLayout>
+
+        </m:FlexBox>
+    </headerContent>
+
+
+    <!-- 🔹 SECTIONS -->
+    <sections>
+
+        <ObjectPageSection title="Product Information">
+            <subSections>
+                <ObjectPageSubSection title="Details">
+                    <blocks>
+                        <m:Text text="{Lapmodel>description}"/>
+                    </blocks>
+                </ObjectPageSubSection>
+            </subSections>
+        </ObjectPageSection>
+
+    </sections>
+    <sections>
+
+        <ObjectPageSection title="Product Rating">
+            <subSections>
+                <ObjectPageSubSection title="Reviews">
+                    <blocks>
+                        <m:RatingIndicator value="{Lapmodel>averageRating}" maxValue="5"/>
+                    </blocks>
+                </ObjectPageSubSection>
+            </subSections>
+        </ObjectPageSection>
+
+    </sections>
+
+</ObjectPageLayout>
+    </m:App>
+</mvc:View>

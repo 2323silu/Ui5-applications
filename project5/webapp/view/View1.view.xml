@@ -1,0 +1,75 @@
+<mvc:View xmlns:form="sap.ui.layout.form" controllerName="project5.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:l="sap.ui.layout"
+	xmlns:e="sap.ui.layout.form"
+    xmlns:f="sap.f"
+	xmlns:card="sap.f.cards"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}" class="loginpage">
+
+   <!-- <VBox class="sapUiSmallMargin">
+		<f:SimpleForm id="SimpleFormChange354"
+			editable="true"
+			layout="ResponsiveGridLayout"
+			title="Employee Login Form"
+			labelSpanXL="3"
+			labelSpanL="3"
+			labelSpanM="3"
+			labelSpanS="12"
+			adjustLabelSpan="false"
+			emptySpanXL="4"
+			emptySpanL="4"
+			emptySpanM="4"
+			emptySpanS="0"
+			columnsXL="1"
+			columnsL="1"
+			columnsM="1"
+			singleContainerFullSize="false"
+             >
+			<f:content>
+				<Label text="User Nmae" />
+				<Input  id="name" type="Email" required="true" />
+				<Label text="Password" />
+				<Input id="password" type="Password" required="true" />
+                <Button text="Sign In" press="Onsignin" icon="sap-icon://visits"/>
+			    
+			</f:content>
+		</f:SimpleForm>
+<//VBox> -->
+<VBox alignItems="Center" justifyContent="Center" height="100%" >
+
+<f:Card class="sapUiMediumMargin" width="1000px" >
+		<f:header>
+			<card:Header
+				title="Employee Login Page"
+				iconSrc="sap-icon://employee-pane" />
+		</f:header>
+		<f:content>
+			<VBox 
+            height="110px"
+            width="1000px"
+				class="sapUiMediumMargin"
+				justifyContent="Center"
+                alignItems="Stretch">
+                <Label text="User Name" />
+				<Input  id="name" type="Email" required="true" />
+				<Label text="Password" />
+				<Input id="password" type="Password" required="true" />
+                <Button text="Sign In" press="Onsignin" icon="sap-icon://visits" class="logbtn"/>
+            </VBox>
+		</f:content>
+	</f:Card>
+    </VBox>
+	<Button text="Reject" ></Button>
+	<Button text="Reward" ></Button>
+	<Button text="Cancel"></Button>	
+    <List
+		items="{/Products}"
+		headerText="Products">
+		<ObjectListItem
+			title="{Description}"
+			type="Active">
+		</ObjectListItem>
+	</List>
+    </Page>
+</mvc:View>

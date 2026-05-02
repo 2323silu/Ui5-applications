@@ -1,0 +1,169 @@
+{
+  "_version": "1.81.0",
+  "sap.app": {
+    "id": "project5",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.20.2",
+      "toolsId": "7748dd8b-f736-4864-a319-aa64cce3a61c"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/V2/OData/OData.svc/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "localUri": "localService/mainService/metadata.xml",
+          "odataVersion": "2.0"
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": false,
+    "dependencies": {
+      "minUI5Version": "1.144.1",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {},
+        "sap.f": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "project5.i18n.i18n"
+        }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {
+          "useBatch":false
+        }
+      },
+      "empmodel":{
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "model/empdata.json"
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "project5.view",
+        "async": true,
+        "viewPath": "project5.view"
+      },
+      "routes": [
+        {
+          "name": "RouteView1",
+          "pattern": ":?query:",
+          "target": [
+            "TargetView1"
+          ]
+        },
+        {
+          "pattern": "main",
+          "name": "main",
+          "target": "main"
+        },
+        {
+          "pattern": "dashboard",
+          "name": "dashboard",
+          "target": [
+            "dashboard"
+          ]
+        },
+        {
+          "pattern": "attendance",
+          "name": "attendance",
+          "target": [
+            "attendance"
+          ]
+        },
+        {
+          "pattern": "reports",
+          "name": "reports",
+          "target": [
+            "reports"
+          ]
+        }
+      ],
+      "targets": {
+        "TargetView1": {
+          "id": "view1",
+          "name": "View1"
+        },
+        "main": {
+          "name": "Main"
+        },
+
+        "dashboard": {
+          "name": "Dashboard",
+          "controlId": "splitApp",
+          "controlAggregation": "detailPages",
+          "parent": "main" 
+        },
+        "attendance": {
+          "name": "Attendance",
+          "controlId": "splitApp",
+          "controlAggregation": "detailPages",
+          "parent": "main" 
+        },
+        "reports": {
+          "name": "Reports",
+          "controlId": "splitApp",
+          "controlAggregation": "detailPages",
+          "parent": "main" 
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "project5.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}

@@ -1,0 +1,54 @@
+<mvc:View xmlns:form="sap.ui.layout.form" controllerName="project4.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    xmlns="sap.m">
+    <Page id="page" visible="true">
+    <form:SimpleForm >
+    <VBox id="simpleform">
+    <Label text="EmployeeID:" labelFor="em" ></Label>
+    <Input value="{appmodel>/Employee/EmployeeId}" placeholder="EmployeeID" required="true" width="20rem" id="em"></Input>
+
+     <Label text="First name:" labelFor="pl" ></Label>
+    <Input value="{appmodel>/Employee/Firstname}" placeholder="First Name" required="true" width="20rem" id="pl"></Input>
+
+     <Label text="lastname:" labelFor="lm" ></Label>
+    <Input value="{appmodel>/Employee/lastname}" placeholder="Last Name" required="true" width="20rem" id="lm"></Input>
+
+     <Label text="Emailaddress:" labelFor="eml" ></Label>
+    <Input value="{appmodel>/Employee/Email}" placeholder="Email" required="true" width="20rem" id="eml"></Input>
+
+     <Label text="phonenumber:" labelFor="ph" ></Label>
+    <Input value="{appmodel>/Employee/mobilenumber}" placeholder="Enter Mobile Number" required="true" width="20rem" id="ph"></Input>
+
+     <Label text="Choose your gender" labelFor="gen"  ></Label>
+    <RadioButtonGroup id="gen" selectedIndex="{appmodel>/Employee/gender}" >
+    <RadioButton text="Male" ></RadioButton>
+    <RadioButton text="Female" ></RadioButton>
+    <RadioButton text="Other" ></RadioButton>
+    </RadioButtonGroup>
+     <Label text="Choose your Department" labelFor="cm" ></Label>
+    <ComboBox width="20rem" id="cm" placeholder="Choose your Departmrnt" value="{appmodel>/Employee/department}" >
+    <items>
+      	<core:Item key="Asset Management" text="Asset Management" />
+        <core:Item key="Business Development" text="Business Development" />
+        <core:Item key="Creative Services" text="Creative Services" />
+        <core:Item key="Engineering" text="Engineering" />
+        <core:Item key="General Management" text="General Management" />
+        <core:Item key="Information Technology / Technology" text="Information Technology / Technology" />
+        <core:Item key="Legal" text="Legal" />
+        <core:Item key="Operations" text="Operations" />
+    </items>
+    </ComboBox>
+     <Label text="Choose your DOB" labelFor="db" ></Label>
+     <DateTimePicker id="db" placeholder="Choose your Dob" width="20rem" value="{appmodel>/Employee/dateofjoin}"></DateTimePicker>
+     <!-- <Switch type="AcceptReject" customData="{/Employee/isActive}"></Switch> -->
+     <HBox >
+     <Button id="btn" press="onClick" icon="sap-icon://sys-enter" text="Submit"></Button>
+     <Button id="clea" press="" icon="sap-icon://clear-all" text="Clear"></Button>
+    </HBox>
+
+    </VBox>
+    </form:SimpleForm>
+    
+    </Page>
+</mvc:View>

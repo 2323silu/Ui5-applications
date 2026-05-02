@@ -1,0 +1,11 @@
+{
+     
+        "newStudent": {
+           "StudentID": "",
+           "StudentNAME": "",
+          "StudentAge": "",
+          "StudentCourse": "",
+           "StudentCity": ""
+         },
+         "students": []
+}
